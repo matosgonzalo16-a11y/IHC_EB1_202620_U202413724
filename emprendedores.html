@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asistente · Emprendedores | SUNAT Conecta</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="proto-bar">
+    <a class="marca" href="index.html">SUNAT Conecta</a>
+    <nav aria-label="Pantallas del prototipo">
+      <a href="independientes.html">1 · Independientes</a>
+      <a href="emprendedores.html" aria-current="page">2 · Emprendedores</a>
+      <a href="mype.html">3 · MYPE</a>
+    </nav>
+  </header>
+
+  <main class="escena">
+    <div class="iphone">
+      <div class="pantalla">
+        <div class="dynamic-island" aria-hidden="true"></div>
+
+        <section class="cabecera">
+          <div class="status-bar"></div>
+          <div class="barra-nav">
+            <a class="volver" href="independientes.html" aria-label="Volver al inicio"><i data-icono="back" data-tam="24"></i></a>
+            <span class="avatar" style="width:36px;height:36px" aria-hidden="true"><i data-icono="spark" data-tam="18"></i></span>
+            <div>
+              <div class="titulo">Asistente SUNAT</div>
+              <div class="sub suave" id="pasoActual">Te orienta · la decisión es tuya</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Conversación: aria-live anuncia los mensajes nuevos -->
+        <div class="contenido chat" id="chat" aria-live="polite">
+          <span class="marca-ia"><i data-icono="spark" data-tam="12"></i>Simulación de IA · respuestas de ejemplo</span>
+        </div>
+
+        <div class="barra-escritura">
+          <button class="icono-btn relleno" id="btnReiniciar" aria-label="Empezar de nuevo"><i data-icono="plus" data-tam="18"></i></button>
+          <form id="formDuda">
+            <label for="duda" class="sr-only">Escribe tu duda</label>
+            <input id="duda" type="text" placeholder="Escribe o dicta tu duda" autocomplete="off">
+            <button class="icono-btn" type="button" id="btnMic" aria-label="Dictar por voz"><i data-icono="mic" data-tam="18"></i></button>
+            <button class="icono-btn" type="submit" aria-label="Enviar"><i data-icono="send" data-tam="18"></i></button>
+          </form>
+        </div>
+        <div class="home-indicator" aria-hidden="true"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/comun.js"></script>
+  <script src="js/emprendedores.js"></script>
+</body>
+</html>
