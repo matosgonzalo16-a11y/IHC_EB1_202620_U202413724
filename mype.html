@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador · MYPE | SUNAT Conecta</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="proto-bar">
+    <a class="marca" href="index.html">SUNAT Conecta</a>
+    <nav aria-label="Pantallas del prototipo">
+      <a href="independientes.html">1 · Independientes</a>
+      <a href="emprendedores.html">2 · Emprendedores</a>
+      <a href="mype.html" aria-current="page">3 · MYPE</a>
+    </nav>
+  </header>
+
+  <main class="escena">
+    <div class="iphone">
+      <div class="pantalla">
+        <div class="dynamic-island" aria-hidden="true"></div>
+
+        <section class="cabecera redondeada">
+          <div class="status-bar"></div>
+          <div class="barra-nav" style="padding-bottom:0">
+            <a class="volver" href="#" data-pronto><i data-icono="back" data-tam="24"></i>Calendario</a>
+            <span class="chip-negocio"><i data-icono="store" data-tam="15"></i>Bodega Rosita</span>
+          </div>
+          <div class="resumen-monto">
+            <div class="suave" style="font-size:14px">IGV + Renta de noviembre</div>
+            <h1 class="grande" id="montoTotalCab">S/ 1 850.00</h1>
+            <div class="vence suave"><i data-icono="cal" data-tam="15"></i><span id="venceTxt">Vence el jueves 18 de diciembre</span></div>
+          </div>
+        </section>
+
+        <div class="contenido">
+          <h2 style="font-size:17px;margin:0">¿Qué pasa si…?</h2>
+
+          <!-- Control segmentado: un escenario a la vez (divulgación progresiva) -->
+          <div class="segmentado" role="tablist" aria-label="Escenarios de pago">
+            <button role="tab" aria-selected="true" data-esc="tiempo">Pago a tiempo</button>
+            <button role="tab" aria-selected="false" data-esc="tarde">Pago tarde</button>
+            <button role="tab" aria-selected="false" data-esc="fracc">Fracciono</button>
+          </div>
+
+          <div class="control-rango" id="ctrlTarde" hidden>
+            <label for="dias">Días de atraso: <strong id="diasVal">10</strong></label>
+            <input type="range" id="dias" min="1" max="60" step="1" value="10">
+          </div>
+          <div class="control-rango" id="ctrlFracc" hidden>
+            <label for="cuotas">Número de cuotas: <strong id="cuotasVal">6</strong></label>
+            <input type="range" id="cuotas" min="2" max="12" step="1" value="6">
+          </div>
+
+          <!-- Desglose agrupado (proximidad) -->
+          <ul class="lista desglose" aria-live="polite">
+            <li><span>Tributo</span><span id="vTributo">S/ 1 850.00</span></li>
+            <li><span id="lInteres">Intereses</span><span id="vInteres">S/ 0.00</span></li>
+            <li><span id="lMulta">Multa</span><span id="vMulta">S/ 0.00</span></li>
+            <li class="total"><span id="lTotal">Total</span><span id="vTotal">S/ 1 850.00</span></li>
+          </ul>
+
+          <div class="aviso calido" id="avisoComparacion">
+            <strong>Si lo dejas para después</strong>
+            <span id="txtComparacion"></span>
+          </div>
+
+          <p class="nota"><i data-icono="info" data-tam="16"></i>Es solo una simulación con montos referenciales. No se paga nada hasta que confirmes.</p>
+
+          <button class="btn btn-primario" id="btnAccion">Pagar a tiempo</button>
+          <button class="btn btn-secundario" id="btnRecordar">Recordármelo en el calendario</button>
+        </div>
+
+        <nav class="tabbar" aria-label="Navegación principal">
+          <a class="tab" href="independientes.html"><i data-icono="home" data-tam="24" data-grosor="1.8"></i>Inicio</a>
+          <a class="tab" href="#" data-pronto><i data-icono="cal" data-tam="24" data-grosor="1.8"></i>Calendario</a>
+          <a class="tab" href="mype.html" aria-current="page"><i data-icono="calc" data-tam="24" data-grosor="2.2"></i>Simular</a>
+          <a class="tab" href="#" id="tabHistorial"><i data-icono="hist" data-tam="24" data-grosor="1.8"></i>Historial</a>
+        </nav>
+        <div class="home-indicator" aria-hidden="true"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/comun.js"></script>
+  <script src="js/mype.js"></script>
+</body>
+</html>
