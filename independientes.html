@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio · Independientes | SUNAT Conecta</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="proto-bar">
+    <a class="marca" href="index.html">SUNAT Conecta</a>
+    <nav aria-label="Pantallas del prototipo">
+      <a href="independientes.html" aria-current="page">1 · Independientes</a>
+      <a href="emprendedores.html">2 · Emprendedores</a>
+      <a href="mype.html">3 · MYPE</a>
+    </nav>
+  </header>
+
+  <main class="escena">
+    <div class="iphone">
+      <div class="pantalla">
+        <div class="dynamic-island" aria-hidden="true"></div>
+
+        <!-- Cabecera azul (30 %) -->
+        <section class="cabecera redondeada">
+          <div class="status-bar"></div>
+          <div class="interior">
+            <div class="saludo">
+              <div class="persona">
+                <span class="avatar" aria-hidden="true">CR</span>
+                <div>
+                  <div class="suave" style="font-size:13px">Buenos días,</div>
+                  <div class="nombre">Carlos Ríos</div>
+                </div>
+              </div>
+              <button class="boton-redondo" id="btnAlertas" aria-label="Alertas: 2 nuevas">
+                <i data-icono="bell"></i><span class="punto" aria-hidden="true"></span>
+              </button>
+            </div>
+            <h1 class="titular" id="titular">Tienes 2 pagos esta semana</h1>
+            <p class="subtitular suave" id="subAlertas">Te avisamos 3 días antes, como lo pediste.</p>
+          </div>
+        </section>
+
+        <div class="contenido">
+          <!-- Lo más urgente: jerarquía visual (la tarjeta más grande y primero) -->
+          <article class="tarjeta destacada" id="tarjetaUrgente" aria-labelledby="conceptoUrgente">
+            <div class="fila-entre">
+              <span class="etiqueta">Lo más urgente</span>
+              <span class="pill urgente" id="pillUrgente">Vence el lunes 15</span>
+            </div>
+            <h2 class="h-concepto" id="conceptoUrgente">Pago a cuenta · 4.ª categoría</h2>
+            <p class="detalle">Recibos por honorarios de noviembre</p>
+            <p class="monto">S/ 120.00</p>
+            <div class="acciones" id="accionesUrgente">
+              <button class="btn btn-primario" id="btnPagar">Pagar ahora</button>
+              <button class="btn btn-secundario btn-corto" id="btnLuego">Luego</button>
+            </div>
+          </article>
+
+          <section aria-labelledby="tituloPendientes">
+            <div class="seccion-titulo" style="margin-bottom:10px">
+              <h2 id="tituloPendientes">Tus pendientes</h2>
+              <a href="#" data-pronto>Ver todo</a>
+            </div>
+            <!-- Semáforo: el color siempre va acompañado de texto -->
+            <ul class="lista" id="listaPendientes">
+              <li><button class="item" data-detalle="Emite tus recibos por honorarios de noviembre antes del 30.">
+                <span class="punto-estado bg-rojo" aria-hidden="true"></span>
+                <span class="textos"><span class="t1">Recibos por honorarios</span><span class="t2">Emitir antes del 30 nov</span></span>
+                <span class="estado rojo" id="estadoRecibos">Pronto</span><span class="chevron"><i data-icono="right" data-tam="16"></i></span>
+              </button></li>
+              <li><button class="item" data-detalle="La declaración anual 2026 vence en marzo. Te avisaremos con tiempo.">
+                <span class="punto-estado bg-ambar" aria-hidden="true"></span>
+                <span class="textos"><span class="t1">Declaración anual 2026</span><span class="t2">Hasta marzo</span></span>
+                <span class="estado ambar">Próximo</span><span class="chevron"><i data-icono="right" data-tam="16"></i></span>
+              </button></li>
+              <li><button class="item" data-detalle="Tu suspensión de retenciones de 4.ª categoría está aprobada.">
+                <span class="punto-estado bg-verde" aria-hidden="true"></span>
+                <span class="textos"><span class="t1">Suspensión de 4.ª cat.</span><span class="t2">Aprobada</span></span>
+                <span class="estado verde">Al día</span><span class="chevron"><i data-icono="right" data-tam="16"></i></span>
+              </button></li>
+            </ul>
+          </section>
+
+          <!-- Guardado automático: el trámite se puede retomar -->
+          <button class="aviso" id="avisoBorrador" style="text-align:left">
+            <i data-icono="cloud"></i>
+            <span>Tu declaración de ayer quedó guardada. Puedes seguir donde la dejaste.</span>
+          </button>
+        </div>
+
+        <nav class="tabbar" aria-label="Navegación principal">
+          <a class="tab" href="independientes.html" aria-current="page"><i data-icono="home" data-tam="24" data-grosor="2.2"></i>Inicio</a>
+          <a class="tab" href="#listaPendientes"><i data-icono="list" data-tam="24" data-grosor="1.8"></i>Pendientes</a>
+          <a class="tab" href="emprendedores.html"><i data-icono="chat" data-tam="24" data-grosor="1.8"></i>Ayuda</a>
+          <a class="tab" href="#" data-pronto><i data-icono="user" data-tam="24" data-grosor="1.8"></i>Perfil</a>
+        </nav>
+        <div class="home-indicator" aria-hidden="true"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/comun.js"></script>
+  <script src="js/independientes.js"></script>
+</body>
+</html>
